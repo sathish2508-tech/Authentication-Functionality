@@ -1,0 +1,25 @@
+/* Write your CSS code here */
+.header-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.nav-item {
+  margin: 0 10px;
+}
+
+.nav-link {
+  color: #551a8b;
+  text-decoration: underline;
+  font-family: Roboto;
+  font-size: 18px;
+}

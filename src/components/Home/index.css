@@ -1,0 +1,14 @@
+/* Write your CSS code here */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  font-family: 'Roboto';
+}
+
+.home-heading {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}

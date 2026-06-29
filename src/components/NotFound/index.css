@@ -1,0 +1,12 @@
+/* Write your CSS code here */
+.not-found-container {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Roboto';
+}
+
+.not-found-heading {
+  font-size: 48px;
+  font-weight: bold;
+}
